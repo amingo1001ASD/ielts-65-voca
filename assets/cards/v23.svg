@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#DFE3DA"/>
+  
+  <!-- Protective boundary rings -->
+  <circle cx="400" cy="250" r="195" fill="none" stroke="#B5BDB0" stroke-width="3" stroke-dasharray="12 10"/>
+  <circle cx="400" cy="250" r="148" fill="#ECEFE9"/>
+  <!-- Blocked outside dots -->
+  <circle cx="155" cy="145" r="12" fill="#C26D6D"/>
+  <circle cx="645" cy="155" r="12" fill="#C26D6D"/>
+  <circle cx="170" cy="365" r="10" fill="#B5BDB0"/>
+  <circle cx="635" cy="355" r="10" fill="#B5BDB0"/>
+  <!-- Geometric Shield -->
+  <path d="M400,98 L515,142 L515,252 C515,328 465,378 400,406 C335,378 285,328 285,252 L285,142 Z" fill="#2F5878" stroke="#1F211E" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Inner shield highlight -->
+  <path d="M400,124 L490,158 L490,250 C490,310 450,352 400,376 Z" fill="#6F91AC" opacity="0.3"/>
+  <!-- Precision keyhole -->
+  <circle cx="400" cy="226" r="26" fill="#1F211E"/>
+  <polygon points="388,242 412,242 422,310 378,310" fill="#1F211E"/>
+  <circle cx="400" cy="226" r="10" fill="#E2D3BC"/>
+
+</svg>

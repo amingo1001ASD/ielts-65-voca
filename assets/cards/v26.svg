@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#DFE3DA"/>
+  
+  <!-- Wind gusts -->
+  <path d="M90,145 Q195,125 280,150" fill="none" stroke="#6F91AC" stroke-width="6" stroke-linecap="round"/>
+  <path d="M120,195 Q230,175 320,200" fill="none" stroke="#2F5878" stroke-width="5" stroke-linecap="round"/>
+  <path d="M85,250 Q180,235 255,255" fill="none" stroke="#6F91AC" stroke-width="4" stroke-linecap="round"/>
+  <!-- Firm grounded earth / rock -->
+  <path d="M240,425 Q400,355 560,425 Z" fill="#1F211E"/>
+  <!-- Deep anchor roots -->
+  <path d="M385,405 L350,455 M400,405 L400,462 M415,405 L455,455" stroke="#8A5A19" stroke-width="6" stroke-linecap="round"/>
+  <!-- Resilient bending bamboo stem -->
+  <path d="M400,395 C395,295 435,215 555,140" fill="none" stroke="#2A6041" stroke-width="14" stroke-linecap="round"/>
+  <!-- Bamboo nodes -->
+  <line x1="398" y1="322" x2="418" y2="320" stroke="#ECEFE9" stroke-width="4"/>
+  <line x1="422" y1="252" x2="440" y2="262" stroke="#ECEFE9" stroke-width="4"/>
+  <line x1="474" y1="192" x2="488" y2="206" stroke="#ECEFE9" stroke-width="4"/>
+  <!-- Vibrant leaves holding strong -->
+  <ellipse cx="578" cy="128" rx="34" ry="12" transform="rotate(-28 578 128)" fill="#2A6041"/>
+  <ellipse cx="520" cy="138" rx="28" ry="10" transform="rotate(-55 520 138)" fill="#669277"/>
+  <ellipse cx="470" cy="235" rx="30" ry="11" transform="rotate(15 470 235)" fill="#2A6041"/>
+
+</svg>

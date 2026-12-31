@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F1F2EE" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="IELTS 6.5" />
+  <title>IELTS 6.5 護眼大圖字卡</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icon-192.svg" />
+  <link rel="apple-touch-icon" href="./assets/icon-192.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="top-bar">
+      <div class="brand-group">
+        <span class="brand-title">IELTS 6.5</span>
+        <span class="streak-pill" id="streak-pill" title="連續練習天數">連續 0 天</span>
+      </div>
+      <div class="top-actions">
+        <button type="button" class="chip-btn chip-btn--primary-soft" id="btn-open-settings" aria-label="設定與 11:00 提醒">
+          設定 / 11:00
+        </button>
+      </div>
+    </header>
+
+    <!-- 4-Mode Navigation -->
+    <nav class="mode-nav" role="tablist" aria-label="訓練關卡">
+      <button type="button" class="mode-tab is-active" role="tab" aria-selected="true" data-mode="vocab">
+        <span class="mode-num">1</span>
+        <span class="mode-label">單字</span>
+      </button>
+      <button type="button" class="mode-tab" role="tab" aria-selected="false" data-mode="spelling">
+        <span class="mode-num">2</span>
+        <span class="mode-label">拼音</span>
+      </button>
+      <button type="button" class="mode-tab" role="tab" aria-selected="false" data-mode="dictation">
+        <span class="mode-num">3</span>
+        <span class="mode-label">聽寫</span>
+      </button>
+      <button type="button" class="mode-tab" role="tab" aria-selected="false" data-mode="speaking">
+        <span class="mode-num">4</span>
+        <span class="mode-label">說話</span>
+      </button>
+    </nav>
+
+    <!-- Compact Progress & Audio Status Strip -->
+    <section class="status-strip" aria-label="進度與語音設定">
+      <div class="progress-wrap">
+        <div class="progress-meta">
+          <span id="progress-text">第 1 / 6 張</span>
+          <span id="theme-badge" class="theme-tag">全部主題</span>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
+        </div>
+      </div>
+      <div class="voice-controls" aria-label="語音與語速">
+        <span class="voice-badge" title="澳洲清晰男聲 William">AU 男聲</span>
+        <button type="button" class="mini-toggle" id="btn-toggle-rate" title="切換正常或慢速">
+          1.0x
+        </button>
+      </div>
+    </section>
+
+    <!-- Main Study Stage -->
+    <main class="stage" id="stage" aria-live="polite">
+      <div class="loading-card">
+        <p>正在載入 IELTS 6.5 字卡...</p>
+      </div>
+    </main>
+  </div>
+
+  <!-- Settings & 11:00 Reminder Sheet -->
+  <div class="modal-backdrop" id="settings-modal" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+      <div class="sheet-header">
+        <h2 id="settings-title">每日設定與 11:00 提醒</h2>
+        <button type="button" class="icon-close" data-close-modal="settings-modal" aria-label="關閉">✕</button>
+      </div>
+      <div class="sheet-body">
+        <!-- Daily Goal -->
+        <div class="setting-block">
+          <div class="setting-label">每日任務份量</div>
+          <p class="setting-desc">ADHD 友善節奏：優先排出今日到期複習（1→3→7→14天）與不熟字卡，再補新卡。</p>
+          <div class="segmented" role="group" aria-label="每日張數">
+            <button type="button" class="seg-btn" id="goal-6" data-goal="6">6 張輕量（預設）</button>
+            <button type="button" class="seg-btn" id="goal-10" data-goal="10">10 張衝刺</button>
+          </div>
+        </div>
+
+        <!-- Theme Filter -->
+        <div class="setting-block">
+          <label class="setting-label" for="theme-select">主題篩選</label>
+          <select id="theme-select" class="select-input">
+            <option value="ALL">全部主題（到期複習與不熟優先）</option>
+          </select>
+        </div>
+
+        <!-- Apple Calendar 11:00 Reminder -->
+        <div class="setting-block setting-block--highlight">
+          <div class="setting-label">每日 11:00 蘋果行事曆提醒</div>
+          <p class="setting-desc">下載標準 .ics 檔，在 iPhone 點開即可加入每天 11:00 重複提醒，不用裝多餘通知外掛。</p>
+          <button type="button" class="btn btn--primary btn--full" id="btn-download-ics">
+            加入每日 11:00 蘋果行事曆 (.ics)
+          </button>
+        </div>
+
+        <!-- Stats -->
+        <div class="setting-block">
+          <div class="setting-label">目前學習紀錄（間隔重複排程）</div>
+          <div class="stats-grid">
+            <div class="stat-box">
+              <div class="stat-value" id="stat-due">0</div>
+              <div class="stat-name">今日待複習</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value" id="stat-mastered">0</div>
+              <div class="stat-name">已熟悉單字</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value" id="stat-total">30</div>
+              <div class="stat-name">字庫總數</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backup -->
+        <div class="setting-block">
+          <div class="setting-label">進度備份（本機儲存）</div>
+          <p class="setting-desc">所有進度與複習排程自動存在你的裝置，換手機或清快取前可一鍵備份。</p>
+          <div class="btn-row">
+            <button type="button" class="btn btn--secondary" id="btn-export-json">匯出 JSON</button>
+            <label class="btn btn--secondary file-btn">
+              匯入 JSON
+              <input type="file" id="input-import-json" accept=".json,application/json" hidden />
+            </label>
+          </div>
+          <button type="button" class="btn btn--ghost-danger btn--full" id="btn-reset-progress" style="margin-top: 10px;">
+            清除所有本機進度
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./data/vocab.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

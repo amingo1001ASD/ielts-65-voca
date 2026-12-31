@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#DFE3DA"/>
+  
+  <!-- Soft halo -->
+  <circle cx="400" cy="250" r="170" fill="#ECEFE9"/>
+  <!-- Three balanced circular renewal arcs -->
+  <path d="M400,108 A142,142 0 0,1 533,298" fill="none" stroke="#2A6041" stroke-width="22" stroke-linecap="round"/>
+  <path d="M510,342 A142,142 0 0,1 268,302" fill="none" stroke="#2F5878" stroke-width="22" stroke-linecap="round"/>
+  <path d="M262,235 A142,142 0 0,1 362,113" fill="none" stroke="#669277" stroke-width="22" stroke-linecap="round"/>
+  <!-- Arrowheads -->
+  <polygon points="546,282 544,316 514,296" fill="#2A6041"/>
+  <polygon points="256,316 260,282 288,304" fill="#2F5878"/>
+  <polygon points="354,96 382,114 352,130" fill="#669277"/>
+  <!-- Central botanical sprout -->
+  <path d="M400,315 L400,205" stroke="#1F211E" stroke-width="7" stroke-linecap="round"/>
+  <path d="M400,265 C352,255 340,210 385,190 C402,215 402,245 400,265 Z" fill="#2A6041"/>
+  <path d="M400,245 C448,235 462,190 416,172 C398,198 398,225 400,245 Z" fill="#8A5A19"/>
+
+</svg>

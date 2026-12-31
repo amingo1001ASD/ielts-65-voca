@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E7EAE3"/>
+  
+  <!-- Large luminous stone disc -->
+  <circle cx="400" cy="250" r="195" fill="#ECEFE9"/>
+  <!-- Floor line -->
+  <line x1="160" y1="435" x2="640" y2="435" stroke="#B5BDB0" stroke-width="3"/>
+  <!-- High-fashion oversized structured coat silhouette -->
+  <circle cx="400" cy="112" r="24" fill="#1F211E"/>
+  <!-- Dramatic wide shoulders & draped long coat -->
+  <path d="M372,144 L428,144 L496,174 L518,322 L486,328 L472,232 L462,402 L338,402 L328,232 L314,328 L282,322 L304,174 Z" fill="#1F211E"/>
+  <!-- Minimalist collar / lapel cut line -->
+  <polyline points="376,144 400,218 424,144" fill="none" stroke="#ECEFE9" stroke-width="4"/>
+  <!-- Wide-leg trousers & boots -->
+  <rect x="356" y="402" width="32" height="33" fill="#3B3F39"/>
+  <rect x="412" y="402" width="32" height="33" fill="#3B3F39"/>
+  <!-- Asymmetric accent pocket line -->
+  <line x1="426" y1="274" x2="454" y2="274" stroke="#BC9259" stroke-width="4" stroke-linecap="round"/>
+  <!-- Subtle architectural vertical frame -->
+  <line x1="215" y1="75" x2="215" y2="435" stroke="#C2D2DE" stroke-width="2"/>
+  <line x1="585" y1="75" x2="585" y2="435" stroke="#C2D2DE" stroke-width="2"/>
+
+</svg>

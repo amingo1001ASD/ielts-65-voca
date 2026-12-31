@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E4E8E0"/>
+  
+  <!-- Subtle blueprint grid -->
+  <g stroke="#CDD3C7" stroke-width="1.5">
+    <line x1="120" y1="120" x2="680" y2="120"/><line x1="120" y1="200" x2="680" y2="200"/>
+    <line x1="120" y1="280" x2="680" y2="280"/><line x1="120" y1="360" x2="680" y2="360"/>
+    <line x1="200" y1="90" x2="200" y2="410"/><line x1="400" y1="90" x2="400" y2="410"/><line x1="600" y1="90" x2="600" y2="410"/>
+  </g>
+  <!-- Point A & Point B solid blocks -->
+  <rect x="135" y="295" width="120" height="95" rx="8" fill="#1F211E"/>
+  <rect x="545" y="295" width="120" height="95" rx="8" fill="#1F211E"/>
+  <!-- Direct practical bridge beam connecting A to B -->
+  <rect x="235" y="275" width="330" height="28" rx="6" fill="#2F5878"/>
+  <!-- Set-square / engineering triangle -->
+  <polygon points="275,275 455,115 455,275" fill="#E2D3BC" stroke="#8A5A19" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="345,248 428,175 428,248" fill="#E4E8E0" stroke="#8A5A19" stroke-width="3"/>
+  <!-- Straight measurement check bar -->
+  <line x1="195" y1="245" x2="605" y2="245" stroke="#2A6041" stroke-width="5" stroke-dasharray="10 8"/>
+  <circle cx="195" cy="245" r="10" fill="#2A6041"/>
+  <circle cx="605" cy="245" r="10" fill="#2A6041"/>
+
+</svg>

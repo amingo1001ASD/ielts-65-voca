@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#DFE3DA"/>
+  
+  <!-- Warm halo -->
+  <circle cx="400" cy="255" r="175" fill="#ECEFE9"/>
+  <!-- Serving tray -->
+  <rect x="150" y="385" width="500" height="18" rx="9" fill="#1F211E"/>
+  <!-- Minimalist teapot (tilted slightly) -->
+  <g transform="translate(270,210) rotate(22)">
+    <ellipse cx="0" cy="0" rx="76" ry="62" fill="#2F5878"/>
+    <rect x="-32" y="-74" width="64" height="16" rx="8" fill="#1F211E"/>
+    <circle cx="0" cy="-84" r="10" fill="#8A5A19"/>
+    <!-- Handle -->
+    <path d="M-70,-18 C-118,-25 -118,35 -68,28" fill="none" stroke="#1F211E" stroke-width="10" stroke-linecap="round"/>
+    <!-- Spout -->
+    <path d="M68,-10 L118,-36 L112,-14 L68,14 Z" fill="#2F5878"/>
+  </g>
+  <!-- Pouring tea stream -->
+  <path d="M385,222 Q450,248 452,320" fill="none" stroke="#8A5A19" stroke-width="7" stroke-linecap="round"/>
+  <!-- Cup 1 (being filled) -->
+  <path d="M408,320 L496,320 L486,374 C484,380 478,384 470,384 L434,384 C426,384 420,380 418,374 Z" fill="#E2D3BC" stroke="#1F211E" stroke-width="3"/>
+  <path d="M495,334 C516,334 516,364 491,364" fill="none" stroke="#1F211E" stroke-width="4"/>
+  <!-- Cup 2 (guest cup) -->
+  <path d="M535,330 L610,330 L602,375 C600,381 595,384 588,384 L557,384 C550,384 545,381 543,375 Z" fill="#C3D5C9" stroke="#1F211E" stroke-width="3"/>
+  <path d="M609,342 C627,342 627,368 606,368" fill="none" stroke="#1F211E" stroke-width="4"/>
+  <!-- Gentle steam above guest cup -->
+  <path d="M572,312 C562,292 582,278 572,260" fill="none" stroke="#BC9259" stroke-width="4" stroke-linecap="round"/>
+
+</svg>

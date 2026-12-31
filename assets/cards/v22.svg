@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E7EAE3"/>
+  
+  <!-- Left interface card -->
+  <rect x="125" y="125" width="195" height="250" rx="22" fill="#ECEFE9" stroke="#1F211E" stroke-width="3.5"/>
+  <rect x="155" y="165" width="135" height="70" rx="12" fill="#2F5878"/>
+  <circle cx="185" cy="295" r="24" fill="#8A5A19"/>
+  <rect x="225" y="282" width="65" height="12" rx="6" fill="#B5BDB0"/>
+  <rect x="225" y="304" width="45" height="12" rx="6" fill="#B5BDB0"/>
+  <!-- Right interface card -->
+  <rect x="480" y="125" width="195" height="250" rx="22" fill="#ECEFE9" stroke="#1F211E" stroke-width="3.5"/>
+  <rect x="510" y="165" width="135" height="70" rx="12" fill="#2A6041"/>
+  <circle cx="615" cy="295" r="24" fill="#2F5878"/>
+  <rect x="510" y="282" width="65" height="12" rx="6" fill="#B5BDB0"/>
+  <rect x="510" y="304" width="45" height="12" rx="6" fill="#B5BDB0"/>
+  <!-- Interactive two-way signal arcs -->
+  <path d="M342,205 Q400,175 458,205" fill="none" stroke="#2F5878" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="452,192 472,206 450,217" fill="#2F5878"/>
+  <path d="M458,295 Q400,325 342,295" fill="none" stroke="#8A5A19" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="348,283 328,294 350,308" fill="#8A5A19"/>
+  <!-- Center touch ripple -->
+  <circle cx="400" cy="250" r="22" fill="#1F211E"/>
+  <circle cx="400" cy="250" r="38" fill="none" stroke="#6F91AC" stroke-width="3" stroke-dasharray="8 6"/>
+
+</svg>

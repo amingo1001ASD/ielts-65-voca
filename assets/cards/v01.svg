@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E7EAE3"/>
+  
+  <circle cx="670" cy="110" r="68" fill="#ECEFE9"/>
+  <!-- Folded map panels -->
+  <polygon points="120,120 290,95 290,390 120,415" fill="#ECEFE9" stroke="#B5BDB0" stroke-width="2"/>
+  <polygon points="290,95 480,125 480,420 290,390" fill="#DFE3DA" stroke="#B5BDB0" stroke-width="2"/>
+  <polygon points="480,125 660,95 660,390 480,420" fill="#ECEFE9" stroke="#B5BDB0" stroke-width="2"/>
+  <!-- Subtle contour terrain -->
+  <path d="M140,340 Q210,290 290,315 T480,350 T640,295" fill="none" stroke="#CDD3C7" stroke-width="10" stroke-linecap="round"/>
+  <path d="M150,180 Q230,150 290,175 T480,195 T630,165" fill="none" stroke="#CDD3C7" stroke-width="6" stroke-linecap="round"/>
+  <!-- Dotted route path -->
+  <path d="M195,335 C245,250 325,295 385,220 C445,145 505,285 575,185" fill="none" stroke="#2F5878" stroke-width="6" stroke-dasharray="14 12" stroke-linecap="round"/>
+  <!-- Pin 1 (Start - Pine) -->
+  <circle cx="195" cy="335" r="16" fill="#2A6041"/>
+  <circle cx="195" cy="335" r="6" fill="#ECEFE9"/>
+  <!-- Pin 2 (Mid - Ochre) -->
+  <path d="M385,165 C365,165 352,180 352,198 C352,222 385,248 385,248 C385,248 418,222 418,198 C418,180 405,165 385,165 Z" fill="#8A5A19"/>
+  <circle cx="385" cy="197" r="11" fill="#ECEFE9"/>
+  <!-- Pin 3 (Destination - Brick) -->
+  <path d="M575,125 C553,125 538,141 538,162 C538,188 575,216 575,216 C575,216 612,188 612,162 C612,141 597,125 575,125 Z" fill="#9E3434"/>
+  <circle cx="575" cy="160" r="12" fill="#ECEFE9"/>
+  <!-- Minimalist compass -->
+  <circle cx="670" cy="110" r="36" fill="none" stroke="#1F211E" stroke-width="2.5"/>
+  <polygon points="670,80 678,110 670,104 662,110" fill="#9E3434"/>
+  <polygon points="670,140 678,110 670,116 662,110" fill="#1F211E"/>
+
+</svg>

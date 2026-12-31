@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E4E8E0"/>
+  
+  <!-- Linen mat -->
+  <rect x="130" y="335" width="540" height="90" rx="18" fill="#DFE3DA"/>
+  <line x1="160" y1="358" x2="640" y2="358" stroke="#B5BDB0" stroke-width="2" stroke-dasharray="8 8"/>
+  <!-- Rising steam arcs -->
+  <path d="M345,195 C325,160 365,135 345,95" fill="none" stroke="#6F91AC" stroke-width="5" stroke-linecap="round"/>
+  <path d="M400,180 C380,140 420,115 400,75" fill="none" stroke="#2F5878" stroke-width="6" stroke-linecap="round"/>
+  <path d="M455,195 C435,160 475,135 455,95" fill="none" stroke="#6F91AC" stroke-width="5" stroke-linecap="round"/>
+  <!-- Handmade ceramic bowl -->
+  <path d="M235,235 L565,235 C555,330 490,375 400,375 C310,375 245,330 235,235 Z" fill="#1F211E"/>
+  <ellipse cx="400" cy="235" rx="165" ry="26" fill="#E2D3BC" stroke="#1F211E" stroke-width="4"/>
+  <!-- Broth / food surface -->
+  <ellipse cx="400" cy="238" rx="135" ry="16" fill="#8A5A19"/>
+  <!-- Bowl base foot -->
+  <rect x="335" y="370" width="130" height="22" rx="6" fill="#3B3F39"/>
+  <!-- Minimalist stoneware stripe -->
+  <path d="M254,288 Q400,315 546,288" fill="none" stroke="#CDD3C7" stroke-width="6" stroke-linecap="round"/>
+  <!-- Chopsticks resting -->
+  <line x1="485" y1="220" x2="645" y2="175" stroke="#8A5A19" stroke-width="8" stroke-linecap="round"/>
+  <line x1="490" y1="234" x2="655" y2="198" stroke="#BC9259" stroke-width="8" stroke-linecap="round"/>
+  <!-- Authentic artisan seal -->
+  <rect x="575" y="290" width="66" height="66" rx="10" fill="#9E3434"/>
+  <rect x="586" y="301" width="44" height="44" rx="5" fill="none" stroke="#ECEFE9" stroke-width="3"/>
+  <circle cx="608" cy="323" r="10" fill="#ECEFE9"/>
+
+</svg>

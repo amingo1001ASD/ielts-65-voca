@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E4E8E0"/>
+  
+  <!-- Layered woven fabric swatches -->
+  <rect x="130" y="130" width="280" height="240" rx="14" fill="#C2D2DE"/>
+  <rect x="180" y="165" width="320" height="230" rx="14" fill="#ECEFE9" stroke="#B5BDB0" stroke-width="2"/>
+  <!-- Flowing hand-stitched seam -->
+  <path d="M165,335 C255,335 280,230 390,230 C495,230 530,320 635,295" fill="none" stroke="#8A5A19" stroke-width="6" stroke-dasharray="18 10" stroke-linecap="round"/>
+  <!-- Tailor's needle -->
+  <line x1="535" y1="145" x2="645" y2="295" stroke="#1F211E" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="545" cy="158" rx="4" ry="10" transform="rotate(-36 545 158)" fill="#E4E8E0"/>
+  <!-- Minimalist tailor shears -->
+  <g transform="translate(310,255) rotate(-25)">
+    <polygon points="0,-6 155,-18 155,-4 0,8" fill="#1F211E"/>
+    <polygon points="0,6 155,18 155,4 0,-8" fill="#3B3F39"/>
+    <circle cx="28" cy="0" r="6" fill="#E2D3BC"/>
+    <circle cx="-38" cy="-26" r="26" fill="none" stroke="#2F5878" stroke-width="11"/>
+    <circle cx="-38" cy="26" r="26" fill="none" stroke="#2F5878" stroke-width="11"/>
+  </g>
+
+</svg>

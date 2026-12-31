@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#DFE3DA"/>
+  
+  <!-- Crosswalk surface -->
+  <rect x="0" y="335" width="800" height="165" fill="#CDD3C7"/>
+  <g fill="#ECEFE9">
+    <polygon points="100,360 175,360 145,455 70,455"/>
+    <polygon points="235,360 310,360 285,455 210,455"/>
+    <polygon points="370,360 445,360 430,455 355,455"/>
+    <polygon points="505,360 580,360 575,455 500,455"/>
+    <polygon points="640,360 715,360 720,455 645,455"/>
+  </g>
+  <!-- Minimalist street tree -->
+  <rect x="612" y="210" width="16" height="125" rx="4" fill="#3B3F39"/>
+  <circle cx="620" cy="170" r="64" fill="#2A6041"/>
+  <circle cx="585" cy="195" r="40" fill="#669277"/>
+  <!-- Walking pedestrian 1 (main) -->
+  <circle cx="330" cy="155" r="24" fill="#1F211E"/>
+  <path d="M312,190 L348,190 L360,295 L302,295 Z" fill="#2F5878"/>
+  <line x1="316" y1="295" x2="286" y2="388" stroke="#1F211E" stroke-width="14" stroke-linecap="round"/>
+  <line x1="344" y1="295" x2="378" y2="385" stroke="#1F211E" stroke-width="14" stroke-linecap="round"/>
+  <line x1="314" y1="205" x2="278" y2="262" stroke="#2F5878" stroke-width="12" stroke-linecap="round"/>
+  <line x1="346" y1="205" x2="384" y2="255" stroke="#2F5878" stroke-width="12" stroke-linecap="round"/>
+  <!-- Walking pedestrian 2 -->
+  <circle cx="465" cy="182" r="20" fill="#1F211E"/>
+  <path d="M450,210 L480,210 L492,302 L438,302 Z" fill="#8A5A19"/>
+  <line x1="454" y1="302" x2="432" y2="382" stroke="#1F211E" stroke-width="11" stroke-linecap="round"/>
+  <line x1="476" y1="302" x2="504" y2="380" stroke="#1F211E" stroke-width="11" stroke-linecap="round"/>
+
+</svg>

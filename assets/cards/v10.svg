@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E7EAE3"/>
+  
+  <!-- Grid of uniform muted circles -->
+  <g fill="#CDD3C7">
+    <circle cx="170" cy="135" r="34"/><circle cx="285" cy="135" r="34"/><circle cx="400" cy="135" r="34"/><circle cx="515" cy="135" r="34"/><circle cx="630" cy="135" r="34"/>
+    <circle cx="170" cy="250" r="34"/><circle cx="285" cy="250" r="34"/><circle cx="515" cy="250" r="34"/><circle cx="630" cy="250" r="34"/>
+    <circle cx="170" cy="365" r="34"/><circle cx="285" cy="365" r="34"/><circle cx="400" cy="365" r="34"/><circle cx="515" cy="365" r="34"/><circle cx="630" cy="365" r="34"/>
+  </g>
+  <!-- One distinctive center geometric emblem -->
+  <circle cx="400" cy="250" r="76" fill="#ECEFE9" stroke="#DFC5C5" stroke-width="6"/>
+  <polygon points="400,180 462,250 400,320 338,250" fill="#1F211E"/>
+  <polygon points="400,180 462,250 400,250" fill="#9E3434"/>
+  <circle cx="400" cy="250" r="14" fill="#ECEFE9"/>
+
+</svg>

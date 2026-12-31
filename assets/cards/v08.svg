@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#DFE3DA"/>
+  
+  <!-- Architectural sunlight trapezoid -->
+  <polygon points="150,70 430,70 570,430 220,430" fill="#ECEFE9"/>
+  <!-- Horizon / wall edge -->
+  <line x1="90" y1="370" x2="710" y2="370" stroke="#B5BDB0" stroke-width="2.5"/>
+  <!-- Soft floor shadow -->
+  <polygon points="340,400 460,400 545,442 405,442" fill="#CDD3C7"/>
+  <!-- Minimalist gallery plinth -->
+  <rect x="340" y="255" width="120" height="145" fill="#E7EAE3" stroke="#1F211E" stroke-width="2.5"/>
+  <!-- Single slender ceramic vessel -->
+  <path d="M382,255 L382,190 C382,175 390,168 390,152 L410,152 C410,168 418,175 418,190 L418,255 Z" fill="#1F211E"/>
+  <!-- Single botanical stem & leaf -->
+  <path d="M400,152 Q408,112 436,88" fill="none" stroke="#2A6041" stroke-width="3.5" stroke-linecap="round"/>
+  <ellipse cx="442" cy="84" rx="18" ry="8" transform="rotate(-32 442 84)" fill="#2A6041"/>
+
+</svg>

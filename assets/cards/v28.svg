@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E7EAE3"/>
+  
+  <!-- Continuous connecting ribbon -->
+  <path d="M90,250 C170,250 180,190 250,190 C320,190 330,310 400,310 C470,310 480,190 550,190 C620,190 630,250 710,250" fill="none" stroke="#1F211E" stroke-width="10" stroke-linecap="round"/>
+  <!-- 4 interlocking clean modules -->
+  <rect x="175" y="145" width="110" height="110" rx="22" fill="#2F5878" stroke="#ECEFE9" stroke-width="6"/>
+  <rect x="305" y="245" width="110" height="110" rx="22" fill="#2A6041" stroke="#ECEFE9" stroke-width="6"/>
+  <rect x="435" y="145" width="110" height="110" rx="22" fill="#8A5A19" stroke="#ECEFE9" stroke-width="6"/>
+  <rect x="565" y="205" width="90" height="90" rx="20" fill="#1F211E" stroke="#ECEFE9" stroke-width="6"/>
+  <!-- Connecting bridge pins -->
+  <circle cx="285" cy="245" r="14" fill="#ECEFE9" stroke="#1F211E" stroke-width="4"/>
+  <circle cx="415" cy="245" r="14" fill="#ECEFE9" stroke="#1F211E" stroke-width="4"/>
+  <circle cx="545" cy="225" r="14" fill="#ECEFE9" stroke="#1F211E" stroke-width="4"/>
+
+</svg>

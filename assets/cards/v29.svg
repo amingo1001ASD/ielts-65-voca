@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#DFE3DA"/>
+  
+  <!-- Planned straight dashed path -->
+  <line x1="100" y1="320" x2="700" y2="320" stroke="#B5BDB0" stroke-width="6" stroke-dasharray="16 14" stroke-linecap="round"/>
+  <circle cx="100" cy="320" r="12" fill="#1F211E"/>
+  <circle cx="700" cy="320" r="10" fill="#B5BDB0"/>
+  <!-- Spontaneous joyful curving detour -->
+  <path d="M240,320 C310,320 315,155 415,155 C505,155 495,285 415,285 C355,285 375,180 485,140 C560,115 615,155 645,190" fill="none" stroke="#8A5A19" stroke-width="10" stroke-linecap="round"/>
+  <!-- Detour destination spark -->
+  <circle cx="645" cy="190" r="24" fill="#9E3434"/>
+  <circle cx="645" cy="190" r="9" fill="#ECEFE9"/>
+  <!-- Playful floating geometric sparks -->
+  <circle cx="335" cy="145" r="10" fill="#2F5878"/>
+  <polygon points="555,95 568,118 542,118" fill="#2A6041"/>
+  <circle cx="525" cy="245" r="8" fill="#BC9259"/>
+
+</svg>

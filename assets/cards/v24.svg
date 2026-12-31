@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E4E8E0"/>
+  
+  <!-- Incoming single beam -->
+  <line x1="80" y1="265" x2="325" y2="265" stroke="#1F211E" stroke-width="10" stroke-linecap="round"/>
+  <!-- Refracted 3 colored innovation rays -->
+  <line x1="455" y1="225" x2="720" y2="125" stroke="#8A5A19" stroke-width="12" stroke-linecap="round"/>
+  <line x1="470" y1="265" x2="725" y2="265" stroke="#2F5878" stroke-width="12" stroke-linecap="round"/>
+  <line x1="455" y1="305" x2="720" y2="405" stroke="#2A6041" stroke-width="12" stroke-linecap="round"/>
+  <!-- Central glass prism -->
+  <polygon points="400,115 515,360 285,360" fill="#ECEFE9" stroke="#1F211E" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="400,115 445,360 285,360" fill="#C2D2DE" opacity="0.45"/>
+  <!-- Spark accents -->
+  <circle cx="400" cy="260" r="18" fill="#8A5A19"/>
+  <circle cx="585" cy="176" r="9" fill="#E2D3BC"/>
+  <circle cx="620" cy="265" r="9" fill="#C2D2DE"/>
+  <circle cx="585" cy="354" r="9" fill="#C3D5C9"/>
+
+</svg>

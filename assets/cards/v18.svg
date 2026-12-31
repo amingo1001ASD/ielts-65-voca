@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E4E8E0"/>
+  
+  <!-- Outer subtle urban blocks -->
+  <rect x="65" y="210" width="75" height="205" fill="#CDD3C7"/>
+  <rect x="660" y="180" width="75" height="235" fill="#CDD3C7"/>
+  <!-- Protective glass/steel dome -->
+  <path d="M195,415 L195,265 A205,205 0 0,1 605,265 L605,415 Z" fill="#ECEFE9" stroke="#2F5878" stroke-width="6"/>
+  <path d="M225,415 L225,270 A175,175 0 0,1 575,270 L575,415 Z" fill="#C3D5C9" opacity="0.45"/>
+  <!-- Base plinth -->
+  <rect x="165" y="405" width="470" height="26" rx="8" fill="#1F211E"/>
+  <!-- Heritage stone arch inside -->
+  <path d="M280,405 L280,275 A70,70 0 0,1 420,275 L420,405 L382,405 L382,285 A32,32 0 0,0 318,285 L318,405 Z" fill="#8A5A19"/>
+  <!-- Preserved pine tree inside -->
+  <rect x="466" y="315" width="16" height="90" fill="#1F211E"/>
+  <polygon points="474,165 418,275 530,275" fill="#2A6041"/>
+  <polygon points="474,215 410,335 538,335" fill="#669277"/>
+
+</svg>
