@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E4E8E0"/>
+  
+  <!-- Wide conduit pipe borders -->
+  <rect x="95" y="110" width="610" height="280" rx="28" fill="#ECEFE9" stroke="#1F211E" stroke-width="4"/>
+  <!-- 4 parallel high-speed data lanes -->
+  <line x1="125" y1="170" x2="675" y2="170" stroke="#CDD3C7" stroke-width="4"/>
+  <line x1="125" y1="224" x2="675" y2="224" stroke="#CDD3C7" stroke-width="4"/>
+  <line x1="125" y1="278" x2="675" y2="278" stroke="#CDD3C7" stroke-width="4"/>
+  <line x1="125" y1="332" x2="675" y2="332" stroke="#CDD3C7" stroke-width="4"/>
+  <!-- Data packets flowing smoothly -->
+  <rect x="150" y="154" width="145" height="32" rx="16" fill="#2F5878"/>
+  <rect x="340" y="154" width="215" height="32" rx="16" fill="#6F91AC"/>
+  <rect x="590" y="154" width="65" height="32" rx="16" fill="#2F5878"/>
+  <rect x="195" y="208" width="210" height="32" rx="16" fill="#2A6041"/>
+  <rect x="445" y="208" width="180" height="32" rx="16" fill="#669277"/>
+  <rect x="140" y="262" width="110" height="32" rx="16" fill="#8A5A19"/>
+  <rect x="285" y="262" width="265" height="32" rx="16" fill="#BC9259"/>
+  <rect x="220" y="316" width="175" height="32" rx="16" fill="#1F211E"/>
+  <rect x="435" y="316" width="215" height="32" rx="16" fill="#2F5878"/>
+
+</svg>

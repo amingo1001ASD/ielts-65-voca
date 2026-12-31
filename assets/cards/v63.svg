@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E4E8E0"/>
+  
+  <!-- Floor line -->
+  <rect x="115" y="405" width="570" height="14" rx="6" fill="#1F211E"/>
+  <!-- Desk & monitor (right) -->
+  <rect x="435" y="255" width="200" height="16" rx="4" fill="#1F211E"/>
+  <rect x="595" y="271" width="16" height="134" fill="#3B3F39"/>
+  <rect x="495" y="135" width="125" height="92" rx="10" fill="#2F5878" stroke="#1F211E" stroke-width="4"/>
+  <rect x="548" y="227" width="18" height="28" fill="#1F211E"/>
+  <!-- Screen light glow -->
+  <polygon points="495,145 365,175 365,255 495,220" fill="#C2D2DE" opacity="0.45"/>
+  <!-- Office chair & seated figure (left) -->
+  <rect x="215" y="195" width="22" height="130" rx="8" fill="#B5BDB0"/>
+  <rect x="215" y="305" width="115" height="22" rx="8" fill="#B5BDB0"/>
+  <rect x="262" y="327" width="16" height="78" fill="#3B3F39"/>
+  <circle cx="290" cy="175" r="26" fill="#1F211E"/>
+  <path d="M262,212 L318,212 L330,305 L260,305 Z" fill="#8A5A19"/>
+  <polyline points="322,300 375,300 375,396" fill="none" stroke="#1F211E" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg>

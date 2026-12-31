@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E4E8E0"/>
+  
+  <circle cx="635" cy="115" r="46" fill="#E2D3BC"/>
+  <!-- Far skyline layer -->
+  <rect x="70" y="185" width="75" height="245" fill="#CDD3C7"/>
+  <rect x="195" y="125" width="85" height="305" fill="#B5BDB0"/>
+  <rect x="485" y="110" width="90" height="320" fill="#B5BDB0"/>
+  <rect x="645" y="165" width="80" height="265" fill="#CDD3C7"/>
+  <!-- Front bold skyscrapers -->
+  <rect x="125" y="215" width="105" height="215" rx="4" fill="#2F5878"/>
+  <rect x="260" y="145" width="115" height="285" rx="4" fill="#1F211E"/>
+  <rect x="395" y="190" width="110" height="240" rx="4" fill="#3B3F39"/>
+  <rect x="530" y="235" width="115" height="195" rx="4" fill="#2F5878"/>
+  <!-- Warm lit window grid -->
+  <g fill="#E2D3BC">
+    <rect x="284" y="175" width="22" height="18"/><rect x="326" y="175" width="22" height="18"/>
+    <rect x="284" y="212" width="22" height="18"/><rect x="326" y="212" width="22" height="18"/>
+    <rect x="284" y="249" width="22" height="18"/><rect x="326" y="249" width="22" height="18"/>
+    <rect x="418" y="220" width="20" height="16"/><rect x="458" y="220" width="20" height="16"/>
+    <rect x="418" y="255" width="20" height="16"/><rect x="458" y="255" width="20" height="16"/>
+    <rect x="148" y="245" width="20" height="16"/><rect x="184" y="245" width="20" height="16"/>
+    <rect x="556" y="265" width="22" height="16"/><rect x="594" y="265" width="22" height="16"/>
+  </g>
+  <rect x="45" y="425" width="710" height="16" rx="6" fill="#1F211E"/>
+
+</svg>

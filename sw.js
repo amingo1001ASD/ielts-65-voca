@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ielts-65-voca-v1';
+const CACHE_NAME = 'ielts-65-voca-v3-100words';
 const CORE_ASSETS = [
   './',
   './index.html',

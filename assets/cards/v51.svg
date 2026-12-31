@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E4E8E0"/>
+  
+  <!-- Planner board -->
+  <rect x="130" y="75" width="540" height="350" rx="22" fill="#ECEFE9" stroke="#1F211E" stroke-width="3.5"/>
+  <!-- Top header bar -->
+  <rect x="130" y="75" width="540" height="58" rx="18" fill="#1F211E"/>
+  <circle cx="170" cy="104" r="9" fill="#E2D3BC"/>
+  <circle cx="202" cy="104" r="9" fill="#C3D5C9"/>
+  <circle cx="234" cy="104" r="9" fill="#C2D2DE"/>
+  <!-- Modular curriculum blocks -->
+  <rect x="165" y="160" width="145" height="96" rx="12" fill="#2F5878"/>
+  <rect x="328" y="160" width="145" height="96" rx="12" fill="#2A6041"/>
+  <rect x="491" y="160" width="145" height="96" rx="12" fill="#E2D3BC" stroke="#8A5A19" stroke-width="3"/>
+  <rect x="165" y="276" width="215" height="114" rx="12" fill="#8A5A19"/>
+  <rect x="398" y="276" width="238" height="114" rx="12" fill="#C2D2DE" stroke="#2F5878" stroke-width="3"/>
+  <!-- Subtle internal lines -->
+  <rect x="188" y="192" width="85" height="10" rx="5" fill="#ECEFE9"/>
+  <rect x="351" y="192" width="85" height="10" rx="5" fill="#ECEFE9"/>
+  <rect x="188" y="315" width="135" height="12" rx="6" fill="#ECEFE9"/>
+  <rect x="424" y="315" width="155" height="12" rx="6" fill="#2F5878"/>
+
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E4E8E0"/>
+  
+  <!-- Frame -->
+  <rect x="150" y="70" width="500" height="360" rx="20" fill="#ECEFE9" stroke="#B5BDB0" stroke-width="3"/>
+  <!-- Horizontal weft strips -->
+  <rect x="180" y="120" width="440" height="46" rx="8" fill="#C2D2DE"/>
+  <rect x="180" y="227" width="440" height="46" rx="8" fill="#E2D3BC"/>
+  <rect x="180" y="334" width="440" height="46" rx="8" fill="#C3D5C9"/>
+  <!-- Vertical warp strips weaving over/under -->
+  <rect x="235" y="95" width="48" height="310" rx="8" fill="#1F211E"/>
+  <rect x="376" y="95" width="48" height="310" rx="8" fill="#2F5878"/>
+  <rect x="517" y="95" width="48" height="310" rx="8" fill="#2A6041"/>
+  <!-- Over-weave patches to create crisp interlocking illusion -->
+  <rect x="225" y="227" width="68" height="46" fill="#E2D3BC"/>
+  <rect x="366" y="120" width="68" height="46" fill="#C2D2DE"/>
+  <rect x="366" y="334" width="68" height="46" fill="#C3D5C9"/>
+  <rect x="507" y="227" width="68" height="46" fill="#E2D3BC"/>
+  <!-- Subtle stitch marks -->
+  <line x1="259" y1="108" x2="259" y2="392" stroke="#ECEFE9" stroke-width="2" stroke-dasharray="8 8" opacity="0.5"/>
+  <line x1="400" y1="108" x2="400" y2="392" stroke="#ECEFE9" stroke-width="2" stroke-dasharray="8 8" opacity="0.5"/>
+  <line x1="541" y1="108" x2="541" y2="392" stroke="#ECEFE9" stroke-width="2" stroke-dasharray="8 8" opacity="0.5"/>
+
+</svg>

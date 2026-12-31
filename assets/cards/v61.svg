@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E7EAE3"/>
+  
+  <!-- Minimalist dining plate -->
+  <circle cx="400" cy="250" r="175" fill="#ECEFE9" stroke="#1F211E" stroke-width="4"/>
+  <circle cx="400" cy="250" r="138" fill="#DFE3DA"/>
+  <!-- Left half: leafy greens -->
+  <path d="M400,112 A138,138 0 0,0 400,388 Z" fill="#C3D5C9"/>
+  <ellipse cx="332" cy="215" rx="34" ry="18" transform="rotate(-30 332 215)" fill="#2A6041"/>
+  <ellipse cx="338" cy="285" rx="34" ry="18" transform="rotate(24 338 285)" fill="#669277"/>
+  <!-- Top right quarter: warm whole grains -->
+  <path d="M400,250 L400,112 A138,138 0 0,1 538,250 Z" fill="#E2D3BC"/>
+  <circle cx="458" cy="188" r="24" fill="#8A5A19"/>
+  <!-- Bottom right quarter: clean protein / berry accent -->
+  <path d="M400,250 L538,250 A138,138 0 0,1 400,388 Z" fill="#C2D2DE"/>
+  <rect x="424" y="276" width="66" height="44" rx="16" fill="#9E3434"/>
+  <!-- Fork & knife minimalist silhouettes -->
+  <line x1="160" y1="150" x2="160" y2="355" stroke="#1F211E" stroke-width="10" stroke-linecap="round"/>
+  <line x1="640" y1="150" x2="640" y2="355" stroke="#1F211E" stroke-width="10" stroke-linecap="round"/>
+
+</svg>

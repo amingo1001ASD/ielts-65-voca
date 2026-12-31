@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#DFE3DA"/>
+  
+  <circle cx="400" cy="205" r="140" fill="#E2D3BC"/>
+  <!-- Subtle low skyline -->
+  <rect x="115" y="325" width="95" height="90" fill="#CDD3C7"/>
+  <rect x="220" y="350" width="70" height="65" fill="#B5BDB0"/>
+  <rect x="515" y="340" width="80" height="75" fill="#B5BDB0"/>
+  <rect x="605" y="315" width="85" height="100" fill="#CDD3C7"/>
+  <!-- Iconic landmark tower -->
+  <rect x="330" y="375" width="140" height="40" rx="4" fill="#1F211E"/>
+  <polygon points="348,375 370,155 430,155 452,375" fill="#2F5878"/>
+  <polygon points="370,155 400,72 430,155" fill="#1F211E"/>
+  <line x1="400" y1="45" x2="400" y2="75" stroke="#1F211E" stroke-width="6" stroke-linecap="round"/>
+  <!-- Arch portal & observation deck -->
+  <rect x="352" y="195" width="96" height="18" rx="4" fill="#8A5A19"/>
+  <path d="M376,375 L376,315 A24,24 0 0,1 424,315 L424,375 Z" fill="#ECEFE9"/>
+  <rect x="95" y="415" width="610" height="14" rx="5" fill="#3B3F39"/>
+
+</svg>

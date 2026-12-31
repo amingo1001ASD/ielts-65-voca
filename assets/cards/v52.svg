@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E7EAE3"/>
+  
+  <!-- Warm light halo behind book -->
+  <circle cx="400" cy="210" r="155" fill="#E2D3BC" opacity="0.7"/>
+  <!-- Left & right book pages -->
+  <path d="M400,155 C345,130 230,130 165,155 L165,375 C230,350 345,350 400,375 Z" fill="#ECEFE9" stroke="#1F211E" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M400,155 C455,130 570,130 635,155 L635,375 C570,350 455,350 400,375 Z" fill="#ECEFE9" stroke="#1F211E" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Spine -->
+  <line x1="400" y1="155" x2="400" y2="380" stroke="#1F211E" stroke-width="5"/>
+  <!-- Clean page line strips -->
+  <g fill="#6F91AC">
+    <rect x="205" y="192" width="145" height="12" rx="6"/>
+    <rect x="205" y="226" width="130" height="12" rx="6"/>
+    <rect x="205" y="260" width="145" height="12" rx="6"/>
+    <rect x="205" y="294" width="105" height="12" rx="6"/>
+  </g>
+  <g fill="#2A6041">
+    <rect x="450" y="192" width="145" height="12" rx="6"/>
+    <rect x="450" y="226" width="120" height="12" rx="6"/>
+    <rect x="450" y="260" width="145" height="12" rx="6"/>
+  </g>
+  <!-- Bookmark ribbon -->
+  <polygon points="555,352 555,432 575,414 595,432 595,352" fill="#9E3434"/>
+
+</svg>

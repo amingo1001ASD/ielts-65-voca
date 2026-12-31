@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E7EAE3"/>
+  
+  <!-- Baseline -->
+  <line x1="120" y1="405" x2="680" y2="405" stroke="#1F211E" stroke-width="5" stroke-linecap="round"/>
+  <!-- Ascending mastery bars -->
+  <rect x="160" y="320" width="76" height="85" rx="10" fill="#B5BDB0"/>
+  <rect x="266" y="265" width="76" height="140" rx="10" fill="#6F91AC"/>
+  <rect x="372" y="205" width="76" height="200" rx="10" fill="#2F5878"/>
+  <rect x="478" y="145" width="76" height="260" rx="10" fill="#2A6041"/>
+  <!-- Smooth mastery trend curve -->
+  <path d="M198,290 Q355,245 516,115" fill="none" stroke="#8A5A19" stroke-width="7" stroke-linecap="round"/>
+  <!-- Peak star/badge -->
+  <circle cx="605" cy="128" r="34" fill="#8A5A19"/>
+  <polygon points="605,107 612,121 627,123 616,133 619,148 605,140 591,148 594,133 583,123 598,121" fill="#ECEFE9"/>
+
+</svg>

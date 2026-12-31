@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#DFE3DA"/>
+  
+  <!-- Shared path ground -->
+  <rect x="110" y="395" width="580" height="16" rx="8" fill="#1F211E"/>
+  <!-- Guiding light beam from mentor to learner -->
+  <path d="M320,195 Q440,135 555,175" fill="none" stroke="#8A5A19" stroke-width="7" stroke-dasharray="12 10" stroke-linecap="round"/>
+  <circle cx="565" cy="180" r="24" fill="#8A5A19"/>
+  <circle cx="565" cy="180" r="10" fill="#ECEFE9"/>
+  <!-- Taller Mentor figure (left) -->
+  <circle cx="275" cy="155" r="32" fill="#1F211E"/>
+  <path d="M225,395 L242,205 L308,205 L325,395 Z" fill="#2F5878"/>
+  <!-- Learner figure (center-right) -->
+  <circle cx="445" cy="210" r="26" fill="#1F211E"/>
+  <path d="M404,395 L418,252 L472,252 L486,395 Z" fill="#2A6041"/>
+  <!-- Guiding arm arc -->
+  <path d="M302,225 Q355,215 398,265" fill="none" stroke="#2F5878" stroke-width="14" stroke-linecap="round"/>
+
+</svg>

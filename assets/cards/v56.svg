@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#DFE3DA"/>
+  
+  <!-- Original document (left) -->
+  <rect x="165" y="105" width="235" height="290" rx="16" fill="#ECEFE9" stroke="#1F211E" stroke-width="3.5"/>
+  <rect x="198" y="148" width="140" height="14" rx="7" fill="#2F5878"/>
+  <rect x="198" y="184" width="168" height="12" rx="6" fill="#B5BDB0"/>
+  <rect x="198" y="214" width="155" height="12" rx="6" fill="#B5BDB0"/>
+  <rect x="198" y="244" width="168" height="12" rx="6" fill="#B5BDB0"/>
+  <!-- Copied overlapping document (right) -->
+  <rect x="385" y="125" width="235" height="290" rx="16" fill="#DFC5C5" stroke="#9E3434" stroke-width="4"/>
+  <rect x="418" y="168" width="140" height="14" rx="7" fill="#9E3434"/>
+  <rect x="418" y="204" width="168" height="12" rx="6" fill="#C26D6D"/>
+  <rect x="418" y="234" width="155" height="12" rx="6" fill="#C26D6D"/>
+  <rect x="418" y="264" width="168" height="12" rx="6" fill="#C26D6D"/>
+  <!-- Prohibition slash emblem in center -->
+  <circle cx="400" cy="255" r="56" fill="#ECEFE9" stroke="#9E3434" stroke-width="10"/>
+  <line x1="364" y1="219" x2="436" y2="291" stroke="#9E3434" stroke-width="10" stroke-linecap="round"/>
+
+</svg>

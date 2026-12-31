@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E7EAE3"/>
+  
+  <!-- Moorish/Persian pointed arch frame -->
+  <path d="M205,435 L205,225 Q205,115 400,65 Q595,115 595,225 L595,435 Z" fill="#E2D3BC" stroke="#8A5A19" stroke-width="4"/>
+  <!-- Warm sun disc inside arch -->
+  <circle cx="400" cy="190" r="62" fill="#9E3434"/>
+  <!-- Exotic fan palm leaves -->
+  <g stroke="#1F211E" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M400,395 C375,310 295,255 245,245 C290,295 340,340 400,395 Z" fill="#2A6041"/>
+    <path d="M400,395 C425,310 505,255 555,245 C510,295 460,340 400,395 Z" fill="#2A6041"/>
+    <path d="M400,395 C360,320 330,225 345,165 C375,225 390,305 400,395 Z" fill="#669277"/>
+    <path d="M400,395 C440,320 470,225 455,165 C425,225 410,305 400,395 Z" fill="#669277"/>
+    <path d="M400,395 L400,155" stroke="#1F211E" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <!-- Geometric diamond tiles -->
+  <polygon points="135,165 155,190 135,215 115,190" fill="#2F5878"/>
+  <polygon points="665,165 685,190 665,215 645,190" fill="#2F5878"/>
+  <rect x="165" y="425" width="470" height="18" rx="6" fill="#1F211E"/>
+
+</svg>

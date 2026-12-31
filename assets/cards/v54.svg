@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E4E8E0"/>
+  
+  <circle cx="400" cy="250" r="180" fill="#ECEFE9"/>
+  <!-- Stacked tuition blocks / coins -->
+  <rect x="275" y="352" width="250" height="36" rx="18" fill="#8A5A19" stroke="#1F211E" stroke-width="3"/>
+  <rect x="285" y="310" width="230" height="36" rx="18" fill="#BC9259" stroke="#1F211E" stroke-width="3"/>
+  <rect x="295" y="268" width="210" height="36" rx="18" fill="#E2D3BC" stroke="#1F211E" stroke-width="3"/>
+  <!-- Minimalist graduation mortarboard resting on top -->
+  <polygon points="400,115 565,178 400,242 235,178" fill="#2F5878" stroke="#1F211E" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M308,206 L308,252 C345,274 455,274 492,252 L492,206" fill="#1F211E"/>
+  <!-- Tassel -->
+  <line x1="540" y1="186" x2="540" y2="275" stroke="#9E3434" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="540" cy="282" r="10" fill="#9E3434"/>
+
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E4E8E0"/>
+  
+  <!-- Serene concentric thought rings -->
+  <circle cx="495" cy="185" r="135" fill="none" stroke="#B5BDB0" stroke-width="2.5"/>
+  <circle cx="495" cy="185" r="95" fill="none" stroke="#6F91AC" stroke-width="3"/>
+  <circle cx="495" cy="185" r="54" fill="#E2D3BC"/>
+  <!-- Quiet horizon -->
+  <rect x="0" y="375" width="800" height="125" fill="#DFE3DA"/>
+  <line x1="90" y1="375" x2="710" y2="375" stroke="#B5BDB0" stroke-width="3"/>
+  <!-- Seated calm contemplative figure -->
+  <circle cx="275" cy="245" r="28" fill="#1F211E"/>
+  <path d="M230,375 C235,305 255,280 282,280 C310,280 332,310 342,375 Z" fill="#2F5878"/>
+  <!-- Reflective ripple on ground -->
+  <ellipse cx="495" cy="420" rx="85" ry="12" fill="#C2D2DE"/>
+
+</svg>

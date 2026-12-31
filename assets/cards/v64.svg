@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E7EAE3"/>
+  
+  <!-- Large minimalist battery outline -->
+  <rect x="155" y="150" width="450" height="200" rx="28" fill="#ECEFE9" stroke="#1F211E" stroke-width="6"/>
+  <rect x="605" y="208" width="32" height="84" rx="10" fill="#1F211E"/>
+  <!-- Empty drained slots -->
+  <rect x="285" y="180" width="88" height="140" rx="14" fill="#CDD3C7" opacity="0.5"/>
+  <rect x="392" y="180" width="88" height="140" rx="14" fill="#CDD3C7" opacity="0.5"/>
+  <rect x="499" y="180" width="76" height="140" rx="14" fill="#CDD3C7" opacity="0.5"/>
+  <!-- Last single low brick-red bar -->
+  <rect x="182" y="180" width="84" height="140" rx="14" fill="#9E3434"/>
+  <!-- Subtle rising exhaustion wisp above -->
+  <path d="M365,125 C345,102 385,84 365,62" fill="none" stroke="#B5BDB0" stroke-width="5" stroke-linecap="round"/>
+  <path d="M415,120 C395,96 435,78 415,55" fill="none" stroke="#C26D6D" stroke-width="5" stroke-linecap="round"/>
+
+</svg>

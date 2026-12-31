@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E4E8E0"/>
+  
+  <circle cx="400" cy="250" r="185" fill="#ECEFE9"/>
+  <!-- Rolled diploma scroll -->
+  <rect x="165" y="185" width="470" height="115" rx="57" fill="#E2D3BC" stroke="#1F211E" stroke-width="3.5"/>
+  <ellipse cx="195" cy="242" rx="22" ry="57" fill="#E7EAE3" stroke="#1F211E" stroke-width="3.5"/>
+  <ellipse cx="195" cy="242" rx="9" ry="26" fill="#1F211E"/>
+  <!-- Ribbon band & tails -->
+  <rect x="372" y="182" width="56" height="121" fill="#2F5878"/>
+  <polygon points="376,302 350,415 392,386 410,415 410,302" fill="#2F5878"/>
+  <polygon points="424,302 450,415 408,386 390,415 390,302" fill="#6F91AC"/>
+  <!-- Merit medallion seal -->
+  <circle cx="400" cy="242" r="46" fill="#8A5A19" stroke="#ECEFE9" stroke-width="5"/>
+  <polygon points="400,214 409,232 428,235 414,248 418,267 400,258 382,267 386,248 372,235 391,232" fill="#ECEFE9"/>
+
+</svg>

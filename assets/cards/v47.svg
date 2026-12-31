@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#DFE3DA"/>
+  
+  <!-- Diverging left & right arrows -->
+  <line x1="190" y1="250" x2="105" y2="250" stroke="#2F5878" stroke-width="7" stroke-linecap="round"/>
+  <polygon points="118,234 88,250 118,266" fill="#2F5878"/>
+  <line x1="610" y1="250" x2="695" y2="250" stroke="#8A5A19" stroke-width="7" stroke-linecap="round"/>
+  <polygon points="682,234 712,250 682,266" fill="#8A5A19"/>
+  <!-- Overlapping ambiguous forms -->
+  <circle cx="335" cy="250" r="125" fill="#2F5878" opacity="0.72"/>
+  <rect x="345" y="125" width="235" height="250" rx="22" fill="#8A5A19" opacity="0.68"/>
+  <!-- Intersection ambiguity zone -->
+  <path d="M345,126 A125,125 0 0,1 345,374 Z" fill="#1F211E" opacity="0.35"/>
+  <!-- Subtle question-mark-free split dot -->
+  <circle cx="400" cy="250" r="24" fill="#ECEFE9"/>
+  <path d="M400,226 A24,24 0 0,1 400,274 Z" fill="#1F211E"/>
+
+</svg>

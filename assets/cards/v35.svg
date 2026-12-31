@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#DFE3DA"/>
+  
+  <!-- Editorial golden-ratio frame -->
+  <rect x="135" y="75" width="530" height="350" rx="16" fill="#ECEFE9" stroke="#1F211E" stroke-width="3"/>
+  <!-- Golden spiral division lines -->
+  <line x1="462" y1="75" x2="462" y2="425" stroke="#B5BDB0" stroke-width="2.5"/>
+  <line x1="462" y1="278" x2="665" y2="278" stroke="#B5BDB0" stroke-width="2.5"/>
+  <!-- Balanced sculptural forms -->
+  <path d="M185,385 L185,225 A115,115 0 0,1 415,225 L415,385 Z" fill="#2F5878"/>
+  <circle cx="300" cy="240" r="64" fill="#E2D3BC"/>
+  <circle cx="300" cy="240" r="28" fill="#1F211E"/>
+  <!-- Right upper architectural block -->
+  <rect x="502" y="118" width="122" height="122" rx="61" fill="#2A6041"/>
+  <rect x="536" y="152" width="54" height="54" fill="#ECEFE9"/>
+  <!-- Right lower ochre accent -->
+  <rect x="502" y="314" width="122" height="72" rx="12" fill="#8A5A19"/>
+
+</svg>

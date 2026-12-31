@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E7EAE3"/>
+  
+  <!-- Rising emission clouds -->
+  <circle cx="315" cy="185" r="36" fill="#B5BDB0"/>
+  <circle cx="365" cy="150" r="48" fill="#CDD3C7"/>
+  <circle cx="435" cy="128" r="56" fill="#B5BDB0"/>
+  <circle cx="515" cy="115" r="64" fill="#CDD3C7"/>
+  <circle cx="595" cy="118" r="46" fill="#DFC5C5"/>
+  <!-- Factory chimneys -->
+  <polygon points="215,415 232,225 278,225 295,415" fill="#1F211E"/>
+  <polygon points="325,415 340,255 380,255 395,415" fill="#3B3F39"/>
+  <rect x="228" y="248" width="54" height="14" fill="#9E3434"/>
+  <rect x="336" y="276" width="48" height="12" fill="#8A5A19"/>
+  <!-- Factory roof & building -->
+  <polygon points="150,415 150,330 230,365 230,330 315,365 315,330 435,365 435,415" fill="#2F5878"/>
+  <rect x="115" y="410" width="570" height="18" rx="6" fill="#1F211E"/>
+
+</svg>

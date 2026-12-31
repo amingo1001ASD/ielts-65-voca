@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E7EAE3"/>
+  
+  <!-- Left: wireframe draft blueprint cube -->
+  <g stroke="#2F5878" stroke-width="4" stroke-dasharray="10 8" fill="none">
+    <rect x="125" y="175" width="145" height="145" rx="12"/>
+    <rect x="175" y="130" width="145" height="145" rx="12"/>
+    <line x1="125" y1="175" x2="175" y2="130"/>
+    <line x1="270" y1="175" x2="320" y2="130"/>
+    <line x1="125" y1="320" x2="175" y2="275"/>
+    <line x1="270" y1="320" x2="320" y2="275"/>
+  </g>
+  <!-- Transformation arrow -->
+  <line x1="360" y1="245" x2="445" y2="245" stroke="#8A5A19" stroke-width="7" stroke-linecap="round"/>
+  <polygon points="438,229 468,245 438,261" fill="#8A5A19"/>
+  <!-- Right: solid refined physical prototype -->
+  <polygon points="505,175 555,130 695,130 645,175" fill="#E2D3BC" stroke="#1F211E" stroke-width="3.5" stroke-linejoin="round"/>
+  <polygon points="645,175 695,130 695,275 645,320" fill="#2F5878" stroke="#1F211E" stroke-width="3.5" stroke-linejoin="round"/>
+  <rect x="505" y="175" width="140" height="145" fill="#1F211E" stroke="#1F211E" stroke-width="3.5"/>
+  <circle cx="575" cy="248" r="28" fill="#ECEFE9"/>
+  <circle cx="575" cy="248" r="12" fill="#2A6041"/>
+
+</svg>

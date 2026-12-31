@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#DFE3DA"/>
+  
+  <!-- Soft backdrop circle -->
+  <circle cx="400" cy="250" r="185" fill="#ECEFE9"/>
+  <!-- Tilted scale beam (questioning balance) -->
+  <rect x="392" y="160" width="16" height="235" rx="6" fill="#1F211E"/>
+  <rect x="325" y="388" width="150" height="18" rx="8" fill="#1F211E"/>
+  <g transform="translate(400,190) rotate(-14)">
+    <rect x="-170" y="-7" width="340" height="14" rx="7" fill="#2F5878"/>
+    <circle cx="0" cy="0" r="14" fill="#8A5A19"/>
+    <!-- Left pan (higher) -->
+    <line x1="-145" y1="7" x2="-145" y2="85" stroke="#3B3F39" stroke-width="3"/>
+    <path d="M-190,85 L-100,85 C-105,112 -185,112 -190,85 Z" fill="#9E3434"/>
+    <!-- Right pan (lower) -->
+    <line x1="145" y1="7" x2="145" y2="85" stroke="#3B3F39" stroke-width="3"/>
+    <path d="M100,85 L190,85 C185,112 105,112 100,85 Z" fill="#2A6041"/>
+  </g>
+  <!-- Inspecting lens overlay -->
+  <circle cx="535" cy="145" r="48" fill="none" stroke="#1F211E" stroke-width="8"/>
+  <line x1="570" y1="180" x2="615" y2="225" stroke="#1F211E" stroke-width="12" stroke-linecap="round"/>
+
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E7EAE3"/>
+  
+  <circle cx="400" cy="250" r="185" fill="#ECEFE9"/>
+  <!-- Dress form stand -->
+  <rect x="392" y="375" width="16" height="65" fill="#3B3F39"/>
+  <rect x="335" y="432" width="130" height="14" rx="7" fill="#1F211E"/>
+  <rect x="380" y="92" width="40" height="24" rx="8" fill="#8A5A19"/>
+  <!-- Sharply tailored blazer silhouette -->
+  <path d="M352,126 L448,126 L516,162 L492,375 L308,375 L284,162 Z" fill="#1F211E"/>
+  <!-- Crisp tailored V-lapels -->
+  <polygon points="352,126 400,256 448,126" fill="#ECEFE9"/>
+  <polygon points="352,126 378,215 338,195" fill="#2F5878"/>
+  <polygon points="448,126 422,215 462,195" fill="#2F5878"/>
+  <!-- Center tailored buttons -->
+  <circle cx="400" cy="285" r="7" fill="#E2D3BC"/>
+  <circle cx="400" cy="322" r="7" fill="#E2D3BC"/>
+  <!-- Measuring tape arc around waist -->
+  <path d="M298,295 Q400,322 502,295" fill="none" stroke="#8A5A19" stroke-width="10" stroke-linecap="round"/>
+  <path d="M298,295 Q400,322 502,295" fill="none" stroke="#ECEFE9" stroke-width="3" stroke-dasharray="6 10"/>
+
+</svg>

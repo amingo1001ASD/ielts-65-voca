@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#DFE3DA"/>
+  
+  <!-- Night window panel -->
+  <rect x="135" y="75" width="530" height="350" rx="26" fill="#2F5878"/>
+  <!-- Crescent moon & quiet stars -->
+  <circle cx="565" cy="155" r="38" fill="#E2D3BC"/>
+  <circle cx="582" cy="144" r="32" fill="#2F5878"/>
+  <circle cx="220" cy="135" r="5" fill="#ECEFE9"/>
+  <circle cx="285" cy="165" r="4" fill="#ECEFE9"/>
+  <circle cx="470" cy="128" r="4" fill="#ECEFE9"/>
+  <!-- Wide-awake minimalist eye in center -->
+  <path d="M210,275 Q400,155 590,275 Q400,395 210,275 Z" fill="#ECEFE9" stroke="#1F211E" stroke-width="5"/>
+  <circle cx="400" cy="275" r="56" fill="#1F211E"/>
+  <circle cx="400" cy="275" r="22" fill="#8A5A19"/>
+  <circle cx="418" cy="258" r="9" fill="#ECEFE9"/>
+
+</svg>

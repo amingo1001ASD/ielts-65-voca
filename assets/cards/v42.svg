@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E4E8E0"/>
+  
+  <!-- Clean circular halo -->
+  <circle cx="400" cy="245" r="175" fill="#ECEFE9"/>
+  <!-- Minimalist pipe flow beneath -->
+  <rect x="135" y="375" width="530" height="36" rx="18" fill="#1F211E"/>
+  <line x1="170" y1="393" x2="630" y2="393" stroke="#C2D2DE" stroke-width="8" stroke-dasharray="28 18" stroke-linecap="round"/>
+  <!-- Large pure water droplet -->
+  <path d="M400,98 C400,98 502,220 502,282 A102,102 0 1,1 298,282 C298,220 400,98 400,98 Z" fill="#2F5878"/>
+  <path d="M360,265 C355,295 372,326 400,336" fill="none" stroke="#ECEFE9" stroke-width="10" stroke-linecap="round"/>
+  <!-- Hygiene sparkles (4-point stars) -->
+  <path d="M545,155 L553,177 L575,185 L553,193 L545,215 L537,193 L515,185 L537,177 Z" fill="#2A6041"/>
+  <path d="M250,180 L256,196 L272,202 L256,208 L250,224 L244,208 L228,202 L244,196 Z" fill="#8A5A19"/>
+
+</svg>

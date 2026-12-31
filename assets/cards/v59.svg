@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#DFE3DA"/>
+  
+  <!-- Clipboard frame -->
+  <rect x="215" y="78" width="370" height="365" rx="22" fill="#ECEFE9" stroke="#1F211E" stroke-width="3.5"/>
+  <rect x="325" y="56" width="150" height="44" rx="12" fill="#1F211E"/>
+  <circle cx="400" cy="78" r="8" fill="#E2D3BC"/>
+  <!-- Row 1: checked -->
+  <circle cx="278" cy="162" r="20" fill="#2A6041"/>
+  <polyline points="268,162 276,170 290,154" fill="none" stroke="#ECEFE9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="320" y="150" width="215" height="24" rx="12" fill="#C3D5C9"/>
+  <rect x="320" y="150" width="175" height="24" rx="12" fill="#2A6041"/>
+  <!-- Row 2: checked -->
+  <circle cx="278" cy="248" r="20" fill="#2F5878"/>
+  <polyline points="268,248 276,256 290,240" fill="none" stroke="#ECEFE9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="320" y="236" width="215" height="24" rx="12" fill="#C2D2DE"/>
+  <rect x="320" y="236" width="145" height="24" rx="12" fill="#2F5878"/>
+  <!-- Row 3: in progress -->
+  <circle cx="278" cy="334" r="20" fill="#8A5A19"/>
+  <circle cx="278" cy="334" r="7" fill="#ECEFE9"/>
+  <rect x="320" y="322" width="215" height="24" rx="12" fill="#E2D3BC"/>
+  <rect x="320" y="322" width="105" height="24" rx="12" fill="#8A5A19"/>
+
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E7EAE3"/>
+  
+  <!-- Ground line -->
+  <rect x="95" y="390" width="610" height="16" rx="6" fill="#1F211E"/>
+  <!-- Falling domino sequence -->
+  <g transform="translate(175,388) rotate(48)">
+    <rect x="-24" y="-175" width="48" height="175" rx="8" fill="#6F91AC"/>
+  </g>
+  <g transform="translate(275,388) rotate(36)">
+    <rect x="-24" y="-175" width="48" height="175" rx="8" fill="#2F5878"/>
+  </g>
+  <g transform="translate(380,388) rotate(24)">
+    <rect x="-24" y="-175" width="48" height="175" rx="8" fill="#3B3F39"/>
+  </g>
+  <g transform="translate(490,388) rotate(12)">
+    <rect x="-24" y="-175" width="48" height="175" rx="8" fill="#1F211E"/>
+  </g>
+  <!-- Final upright block about to tip -->
+  <rect x="576" y="213" width="48" height="175" rx="8" fill="#8A5A19"/>
+  <!-- Curved momentum arc above -->
+  <path d="M165,155 Q385,90 595,165" fill="none" stroke="#9E3434" stroke-width="6" stroke-dasharray="12 10" stroke-linecap="round"/>
+  <polygon points="588,150 612,170 582,176" fill="#9E3434"/>
+
+</svg>

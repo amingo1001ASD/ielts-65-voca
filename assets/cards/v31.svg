@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-hidden="true">
+  <rect width="800" height="500" fill="#E7EAE3"/>
+  
+  <circle cx="400" cy="430" r="260" fill="#ECEFE9" stroke="#B5BDB0" stroke-width="2.5"/>
+  <path d="M180,350 Q400,250 620,350" fill="none" stroke="#CDD3C7" stroke-width="3"/>
+  <path d="M250,430 Q400,320 550,430" fill="none" stroke="#CDD3C7" stroke-width="2.5"/>
+  <!-- Curved flight arc -->
+  <path d="M145,280 C225,110 430,90 545,215" fill="none" stroke="#2F5878" stroke-width="6" stroke-dasharray="14 10" stroke-linecap="round"/>
+  <!-- Minimalist paper plane along path -->
+  <polygon points="315,122 368,128 326,154 334,136" fill="#1F211E"/>
+  <!-- Origin dot -->
+  <circle cx="145" cy="280" r="14" fill="#2A6041"/>
+  <!-- Destination bold pin & rings -->
+  <ellipse cx="565" cy="295" rx="68" ry="18" fill="none" stroke="#C26D6D" stroke-width="3"/>
+  <ellipse cx="565" cy="295" rx="38" ry="10" fill="#DFC5C5"/>
+  <path d="M565,148 C533,148 510,172 510,202 C510,242 565,292 565,292 C565,292 620,242 620,202 C620,172 597,148 565,148 Z" fill="#9E3434"/>
+  <circle cx="565" cy="200" r="20" fill="#ECEFE9"/>
+
+</svg>
